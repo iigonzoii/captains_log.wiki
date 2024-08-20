@@ -3,6 +3,9 @@ Captains Log is a website where motorcycle enthusiasts can document and share th
 - Sign up and log in functionality;
 - Creating, Reading, Updating, and Deleting a route
 - Creating, Reading, Updating, and Deleting experiences(their experience and findings on another users course)
+- Creating, Reading, Updating, and Deleting a point of interest
+- Creating, Reading, Updating, and Deleting a vehicle
+- Creating, Reading, Updating, and Deleting an image
 
 ## 1. Account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out
