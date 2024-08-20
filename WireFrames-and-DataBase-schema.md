@@ -3,3 +3,7 @@
 
 ## Course Details Page
 ![course details page](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/CourseDetails.png?alt=media&token=179a8b9d-65a5-4a4d-9aba-164864f36519)
+
+
+## DataBase Schema
+![database schema](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/captains_log_schema.png?alt=media&token=9dac145b-c8f3-4fdb-9e5e-ba3b14611e31)
