@@ -29,7 +29,7 @@ Captains Log is a website where motorcycle enthusiasts can document and share th
 * Users will be able to create, update, and delete photos
 * Users will have access to a database table dictated solely to images where they can create, update, and delete images tied to their route.
 
-##6. Mode of transport
+## 6. Mode of transport
 * Users can create, update, and delete Vehicles from their profile
 * Users will be able to able manage their motorcycles, atvs, and utvs from their homepage.
 * Users will be able to add their vehicle to the routes they have created to give other users further insight. 
