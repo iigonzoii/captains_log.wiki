@@ -8,7 +8,7 @@
 ![course details page](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/CourseDetails.png?alt=media&token=179a8b9d-65a5-4a4d-9aba-164864f36519)
 
 ## Captains Quarters Page
-![user home.. captains quarters component](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/CaptainsQuarters.png?alt=media&token=cbcf9756-53a7-4baa-984c-6b02f5409251)
+![user home.. captains quarters component](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/captainsSchemaUpdated.png?alt=media&token=39b7d4ac-4374-46a8-aa74-0309ba0c32af)
 
 ## DataBase Schema
 ![database schema](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/captains_log_schema.png?alt=media&token=9dac145b-c8f3-4fdb-9e5e-ba3b14611e31)
