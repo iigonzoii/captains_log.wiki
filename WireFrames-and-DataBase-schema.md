@@ -11,4 +11,3 @@
 ![user home.. captains quarters component](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/captainsSchemaUpdated.png?alt=media&token=39b7d4ac-4374-46a8-aa74-0309ba0c32af)
 
 ## DataBase Schema
-![database schema](https://firebasestorage.googleapis.com/v0/b/captains-log-13590.appspot.com/o/captains_log_schema.png?alt=media&token=9dac145b-c8f3-4fdb-9e5e-ba3b14611e31)
